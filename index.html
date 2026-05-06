@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Apple Blossom Priests</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="ios-header">
+        <h1>Sacrament Deliveries</h1>
+        <p class="subtitle">Apple Blossom Priests</p>
+    </header>
+
+    <main class="container">
+        <!-- Dashboard Tabs -->
+        <div class="segment-control">
+            <button class="segment active" onclick="switchTab('deliveries')">Deliveries</button>
+            <button class="segment" onclick="switchTab('participation')">Participation</button>
+        </div>
+
+        <!-- Deliveries View -->
+        <section id="deliveries-view" class="view active">
+            <div class="section-header">
+                <h2>This Week's Route</h2>
+                <button class="btn-icon" onclick="resetWeek()">↻ Reset</button>
+            </div>
+            <ul class="card-list" id="delivery-list">
+                <!-- JavaScript will populate this -->
+            </ul>
+        </section>
+
+        <!-- Participation View -->
+        <section id="participation-view" class="view">
+            <div class="section-header">
+                <h2>Youth Participation</h2>
+            </div>
+            <ul class="card-list" id="leaderboard-list">
+                <!-- JavaScript will populate this -->
+            </ul>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
